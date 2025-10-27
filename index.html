@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>自動音声再生</title>
+</head>
+<body>
+  <script>
+    window.addEventListener('load', () => {
+      const msg = new SpeechSynthesisUtterance("すくすく行ってきます");
+      msg.lang = "ja-JP"; // 日本語
+      msg.rate = 1;       // 話す速さ
+      msg.pitch = 1;      // 声の高さ
+      speechSynthesis.speak(msg);
+    });
+  </script>
+</body>
+</html>
